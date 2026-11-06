@@ -21,7 +21,25 @@
       --text-display: clamp(2.5rem, 1.6rem + 4vw, 5rem);
       --text-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
 
-      :root {
+      --color-pinkbg:#f9d4f8;
+      --color-greentxt:#1f5239;
+      --color-greenbg:#038072;
+      --color-peachtxt:#fdcf96;
+      --color-tanbg:#ffd094;
+      --color-pinktxt:#eb6285;
+      --color-webpagebg:#fcf7f1;
+      --color-accent:#65533c;
+      --color-border:#ff7133;
+
+      --font-display: "Alan Sans", ui-sans-serif, system-ui, sans-serif;
+
+      --text-display: clamp(2.0rem, 0.8rem + 4vw, 4rem);
+      --text-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+
+     
+   }
+
+ :root {
       --rule: 1.5px;
       }
 
@@ -29,4 +47,5 @@
       --color-text: var(--color-blue-50);
       --color-background: var(--color-blue-900);
       }
-   }
+
+  
