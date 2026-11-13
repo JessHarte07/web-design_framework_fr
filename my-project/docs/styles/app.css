@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Week 7: this is where your tokens go. The page in index.html already uses
+   them by name, but nothing defines them yet, so it has no colours, fonts or
+   sizes. Follow the lesson to write the @theme section. */
+
+   @theme {
+
+      --color-pinkbg:#f9d4f8;
+      --color-greentxt:#1f5239;
+      --color-greenbg:#038072;
+      --color-peachtxt:#fdcf96;
+      --color-tanbg:#ffd094;
+      --color-pinktxt:#eb6285;
+      --color-webpagebg:#fcf7f1;
+      --color-accent:#65533c;
+      --color-border:#ff7133;
+
+      --font-display: "Alan Sans", ui-sans-serif, system-ui, sans-serif;
+
+      --text-display: clamp(2.0rem, 0.8rem + 4vw, 4rem);
+      --text-h2: clamp(2rem, 1.2rem + 3.6vw, 4.125rem);
+
+     
+   }
+
+ :root {
+      --rule: 1.5px;
+      }
+
+      [data-theme="dark"] {
+      --color-text: var(--color-blue-50);
+      --color-background: var(--color-blue-900);
+      }
+
+  

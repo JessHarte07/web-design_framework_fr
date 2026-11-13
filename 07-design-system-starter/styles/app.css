@@ -30,6 +30,8 @@
       --color-webpagebg:#fcf7f1;
       --color-accent:#65533c;
       --color-border:#ff7133;
+      --color-text: var(--color-greentxt);
+      --color-background: var(--color-webpagebg);
 
       --font-display: "Alan Sans", ui-sans-serif, system-ui, sans-serif;
 
