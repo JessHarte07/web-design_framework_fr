@@ -1,21 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My App</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/app.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Helpread</title>
+  <link rel="stylesheet" href="assets/app.css" />
 </head>
-<body class="bg-background text-text font-display">
-  <main class="max-w-2xl mx-auto px-6 py-12 md:py-24">
-    <h1 class="text-display font-bold">My wedsite name  here</h1>
-    <p class="mt-4 text-lg"> sentence about what my addon is and who it is for.</p>
-    <button class="mt-8 px-6 py-3 rounded-lg bg-accent text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-greenbg">
-      Get started
-    </button>
-  </main>
-</body>
-</html>
+<body>
+
+  <!-- HEADER -->
+  <header class="container-page flex items-center justify-between py-4">
+    <a href="/" class="flex items-center gap-3">
+      <img src="assets/img/logo.svg" alt="" class="h-10 w-10" />
+      <span class="text-p1 font-semibold text-forest-ink">Helpread</span>
+    </a>
+
+    <nav class="hidden items-center gap-6 text-p2 md:flex" aria-label="Main">
+      <a href="#about">About us</a>
+      <a href="#contact">Contact us</a>
+      <a href="#download">Download</a>
+      <a href="#policy">Policy</a>
+    </nav>
+
+    <div class="flex items-center gap-3 text-p2">
+      <button type="button">Language</button>
+      <button type="button" class="btn-forest">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section">
+      <div class="container-page">
+        <h1 class="text-center font-bold uppercase text-forest-ink">Translation</h1>
+
+        <div class="mt-10 grid gap-10 md:grid-cols-2">
+          <p class="text-h4 font-semibold text-forest-ink">
+            Your one stop translation service for improving your English!
+          </p>
+
+          <div class="space-y-4 text-p2">
+            <p>
+              This web add-on doesn't just translate the text for you, it
+              specifically targets what language level your at and translates
+              accordingly.
+            </p>
+            <p>
+              There are six levels of English you can choose from: A1, A2, B1,
+              B2, C1 and C2.
+            </p>
+            <a href="#" class="btn-icon-link">
+              <span class="grid h-10 w-10 place-items-center rounded-full bg-forest text-cream">→</span>
+              Translate
+            </a>
+          </div>
+        </div>
+
+        <!-- Three character cards -->
+        <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
+          <div class="card-image tilt-left bg-violet">
+            <img src="assets/img/hero-1.png" alt="" class="h-full w-full object-cover" />
+          </div>
+          <div class="card-image bg-sun">
+            <img src="assets/img/hero-2.png" alt="" class="h-full w-full object-cover" />
+          </div>
+          <div class="card-image tilt-right bg-leaf">
+            <img src="assets/img/hero-3.png" alt="" class="h-full w-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
