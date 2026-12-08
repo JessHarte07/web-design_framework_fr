@@ -3,6 +3,8 @@
 @layer properties;
 @layer theme, base, components, utilities;
 
+@source "./docs";
+
 @layer theme {
   :root, :host {
     --font-sans: "Alan Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -408,5 +410,30 @@
       --tw-font-weight: initial;
       --tw-tracking: initial;
     }
+  }
+}
+
+.hero-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+.hero-cards img {
+  width: 100%;
+  max-width: 20rem;   /* caps each card at 320px on phones */
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .hero-cards {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .hero-cards img {
+    width: auto;
+    max-width: 30%;   /* each card takes up to 30% of the row */
   }
 }
