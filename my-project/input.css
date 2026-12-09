@@ -22,7 +22,7 @@
   --color-highlight: #C5CFC2;
 
   /* fluid type scale */
-  --text-h1: clamp(3rem, -0.345rem + 14.27vw, 12.5rem);
+  --text-h1: clamp(2.8rem, -0.345rem + 14.27vw, 12.5rem);
   --text-h1--line-height: 0.9;
   --text-h2: clamp(2.625rem, 1.084rem + 6.57vw, 7rem);
   --text-h2--line-height: 0.95;
@@ -68,6 +68,8 @@
   .btn-forest { @apply inline-flex items-center justify-center rounded-full bg-forest px-6 py-2.5 text-p2 font-semibold text-cream; }
   .btn-sun    { @apply inline-flex items-center justify-center rounded-full bg-sun px-6 py-2.5 text-p2 font-semibold text-ink; }
   .btn-icon-link { @apply inline-flex items-center gap-3 text-p1 font-semibold text-forest-ink; }
+  .btn-cream {@apply inline-flex items-center justify-center rounded-full bg-cream px-6 py-2.5 text-p2 font-semibold text-forest;}
+  .pill {@apply rounded-full bg-sun px-4 py-1 text-p2 font-semibold text-ink;}
 
   .card-forest { @apply rounded-2xl bg-forest p-8 text-cream; }
   .card-peach  { @apply rounded-2xl bg-peach p-6; }
@@ -78,16 +80,18 @@
 
   .num-circle { @apply grid h-8 w-8 shrink-0 place-items-center rounded-full bg-leaf font-bold text-cream; }
 
-  .hero-cards {
+    .hero-cards {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 1.5rem;
+    justify-content: center;
+    gap: 1rem;
     margin-top: 3rem;
-  }
-  .hero-cards img { width: 100%; max-width: 20rem; height: auto; }
-  @media (min-width: 640px) {
-    .hero-cards { flex-direction: row; align-items: flex-end; justify-content: center; }
-    .hero-cards img { width: auto; max-width: 30%; }
-  }
+    }
+    .hero-cards img {
+    height: clamp(12rem, 30vw, 24rem); /* same height for all three */
+    width: auto;
+    max-width: 32%;
+    object-fit: contain;
+    }
 }
