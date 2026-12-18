@@ -230,6 +230,7 @@ body { overflow-x: hidden; }
       flex-direction: column;
       gap: 1.5rem;
     }
+
     .dl-btn {
       display: block;
       border-radius: 0.375rem;
@@ -241,7 +242,14 @@ body { overflow-x: hidden; }
       font-size: clamp(1.75rem, 1.574rem + 0.75vw, 2.25rem);
       line-height: 1.1;
       font-weight: 500;
+      transition: background-color 0.3s ease;
     }
+
+    .dl-btn:hover {
+        background: #FFA800;
+        color: #14281E;
+    }
+
     .dl-btn-chrome { display: none; }
 
     /* ---------- desktop ---------- */
@@ -290,11 +298,17 @@ body { overflow-x: hidden; }
         padding: 1.25rem 4rem;
         font-size: clamp(2.125rem, 1.487rem + 2.72vw, 3.9375rem);
         font-weight: 600;
+        transition: background-color 0.3s ease;
       }
       .dl-btn-chrome { display: block; }
       .dl-btn-mobile { display: none; }
-    }
+   
 
+      .dl-btn:hover {
+          background: #FFA800;
+          color: #14281E;
+      }
+    }
     /*download complete page*/
     /* Download complete page (desktop only) */
 
@@ -386,6 +400,15 @@ body { overflow-x: hidden; }
   font-size: clamp(2.125rem, 1.487rem + 2.72vw, 3.9375rem);
   line-height: 1.1;
   font-weight: 600;
+}
+
+.dc-btn {
+    transition: background-color 0.3s ease;
+}
+
+.dc-btn:hover {
+    background: #FFA800;
+    color: #14281E;
 }
 
 
@@ -494,6 +517,15 @@ body { overflow-x: hidden; }
 .ac-title-desk,
 .ac-submit-desk { display: none; }
 
+.ac-submit {
+    transition: background-color 0.3s ease;
+}
+
+.ac-submit:hover {
+    background: #FFA800;
+    color: #14281E;
+}
+
 /* ---------- desktop ---------- */
 @media (min-width: 48rem) {
   .ac-desk-only { display: inline-flex; }
@@ -545,8 +577,6 @@ body { overflow-x: hidden; }
 
 /*acount created page*/
 
-
-/* Account created page (responsive: mobile first, desktop from 48rem) */
 
 body { overflow-x: hidden; }
 
@@ -613,6 +643,15 @@ body { overflow-x: hidden; }
 }
 .cr-home:focus-visible { outline: 3px solid #FFA800; outline-offset: 3px; }
 
+.cr-home {
+    transition: background-color 0.3s ease;
+}
+
+.cr-home:hover {
+    background: #FFA800;
+    color: #14281E;
+}
+
 /* ---------- desktop ---------- */
 @media (min-width: 48rem) {
   .cr-desk-only { display: inline-flex; }
@@ -664,6 +703,6 @@ body { overflow-x: hidden; }
     color: #1B5E3F;
   }
 
-  /* The Home button is mobile only */
   .cr-home { display: none; }
 }
+    
