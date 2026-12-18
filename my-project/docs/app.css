@@ -706,3 +706,30 @@ body { overflow-x: hidden; }
   .cr-home { display: none; }
 }
     
+/*dark mode toggle button*/
+/* ---------- dark mode fixes ---------- */
+[data-theme="dark"] .text-forest-ink,
+[data-theme="dark"] .text-forest {
+  color: var(--color-cream);
+}
+
+/* forest cards would blend into the forest background, so go darker */
+[data-theme="dark"] .card-forest {
+  background: var(--color-ink);
+}
+
+/* the toggle button flips to cream so it stays visible */
+[data-theme="dark"] .btn-forest {
+  background: var(--color-cream);
+  color: var(--color-forest);
+}
+
+/* sand cards keep their light background, so keep their text dark */
+[data-theme="dark"] .card-sand {
+  color: var(--color-ink);
+}
+
+[data-theme="dark"] .container-page.border-t,
+[data-theme="dark"] footer {
+  border-color: rgba(252, 246, 236, 0.15);
+}
