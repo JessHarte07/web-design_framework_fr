@@ -22,7 +22,9 @@
   },
   "homepage": "https://github.com/JessHarte07/web-design_framework_fr#readme",
   "dependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "tailwindcss": "^4.3.5"
+    "@tailwindcss/cli": "^4.3.5"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
   }
 }

@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Helpread</title>
-  
+  <title>Helpread | Download</title>
+
   <link rel="stylesheet" href="assets/app.css" />
+  <link rel="stylesheet" href="app.css" />
+
+  
+  
 </head>
 <body>
 
@@ -16,23 +20,59 @@
       <span class="text-p1 font-semibold text-forest-ink">Helpread</span>
     </a>
 
-    <nav class="hidden items-center gap-6 text-p2 md:flex" aria-label="Main">
-      <a href="#about">About us</a>
+    <nav class="dl-header-nav text-p2" aria-label="Main">
+      <a href="index.html">About us</a>
       <a href="#contact">Contact us</a>
-      <a href="#download">Download</a>
+      <a href="download.html">Download</a>
       <a href="#policy">Policy</a>
     </nav>
 
     <div class="flex items-center gap-3 text-p2">
-      <button type="button">Language</button>
-      <button type="button" class="btn-forest">Menu</button>
+      <!-- Desktop -->
+      <button type="button" class="dl-desk-only">Language</button>
+      <button type="button" class="btn-forest dl-desk-only">Menu</button>
+
+      <!-- Mobile -->
+      <button type="button" class="dl-icon-btn dl-mobile-only" aria-label="Language">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#14281E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" />
+        </svg>
+      </button>
+      <button type="button" class="dl-icon-btn dl-mobile-only" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24" width="40" height="24" fill="none" stroke="#14281E" stroke-width="3" aria-hidden="true">
+          <path d="M0 3h40M0 12h40M0 21h40" />
+        </svg>
+      </button>
     </div>
   </header>
 
   <main>
-       <section class="section">
-      <div class="container-page">
-        <h2 class="text-left font-bold uppercase text-forest-ink mb-10">Download</h2>
-        <h3 class="text-left text-h4 text-forest-ink ">
-          Join 40 Million users on their English journey!
-        </h3>
+    <section id="download" class="dl-hero">
+
+      <!-- Star: faded on mobile; big, tilted and cropped by the right edge on desktop -->
+      <svg class="dl-star" viewBox="0 0 100 100" fill="#FFA800" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <polygon points="50,2 61.3,33.6 94.8,34.7 68.3,55.2 77.6,87.3 50,68.5 22.4,87.3 31.7,55.2 5.2,34.7 38.7,33.6" />
+      </svg>
+
+      <div class="container-page dl-inner">
+        <h2 class="dl-title">Download</h2>
+
+        <h3 class="dl-sub">Join 40 Million users on their English journey!</h3>
+
+        <ul class="dl-stats">
+          <li class="s-downloads">45 million downloads</li>
+          <li class="s-languages">10+ languages</li>
+          <li class="s-reviews">5 stars reviews</li>
+        </ul>
+
+        <div class="dl-actions">
+          <a href="#" class="dl-btn dl-btn-mobile">Download On desktop</a>
+          <a href="download-complete.html" class="dl-btn dl-btn-chrome">Add to Chrome</a>
+          <a href="create-account.html" class="dl-btn dl-btn-mobile">Create an account</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
