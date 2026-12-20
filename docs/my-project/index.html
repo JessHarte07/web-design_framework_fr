@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Helpread</title>
+
+  <script>
+  try {
+    var saved = localStorage.getItem("theme");
+    document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+  } catch (e) {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
+
+  <link rel="stylesheet" href="assets/app.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="ix-header container-page flex items-center justify-between py-4">
+    <a href="/" class="flex items-center gap-3">
+      <img src="assets/images/pngtree-translating-icon-simple-style-png-image_1838402.png" alt="" class="h-10 w-10" />
+      <span class="text-p1 font-semibold text-forest-ink">Helpread</span>
+    </a>
+
+    <nav class="hidden items-center gap-6 text-p2 md:flex" aria-label="Main">
+      <a href="process-page.html">Process Page</a>
+      <a href="contact.html">Contact us</a>
+      <a href="download.html">Download</a>
+      <a href="policy.html">Policy</a>
+    </nav>
+
+    <div class="flex items-center gap-3 text-p2">
+      <button type="button" class="ix-desk">Language</button>
+      <button type="button" class="btn-forest" data-theme-toggle aria-pressed="false">Dark mode</button>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" /></svg>
+      </button>
+      <button type="button" class="ix-mobile-icon" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24" width="40" height="24" fill="none" stroke="currentcolor" stroke-width="3" aria-hidden="true"><path d="M0 3h40M0 12h40M0 21h40" /></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO (shared: description and shark card are desktop only) -->
+    <section class="section ix-hero">
+      <div class="container-page">
+        <h2 class="text-center font-bold uppercase text-forest-ink">Translation</h2>
+
+        <div class="mt-10 grid gap-10 md:grid-cols-2">
+          <p class="ix-intro text-h4 font-semibold text-forest-ink">
+            Your one stop translation service for improving your English!
+          </p>
+
+          <div class="ix-desk space-y-4 text-p2">
+            <p>
+              This web add-on doesn't just translate the text for you, it
+              specifically targets what language level your at and translates
+              accordingly.
+            </p>
+            <p>
+              There are six levels of English you can choose from: A1, A2, B1,
+              B2, C1 and C2.
+            </p>
+            <a href="#" class="btn-icon-link">
+              <span class="grid h-10 w-10 place-items-center rounded-full bg-forest text-cream">→</span>
+              Translate
+            </a>
+          </div>
+        </div>
+
+        <!-- Character cards (the shark card is hidden on mobile via CSS) -->
+        <div class="hero-cards">
+          <img class="ix-desk" src="assets/images/Rectangle_36.png" alt="Illustration of a person with a shark on their head" />
+          <img src="assets/images/Rectangle_37.png" alt="Illustration of a person with curly hair" />
+          <img src="assets/images/Rectangle_38.png" alt="Illustration of a person with a cat on their head" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MOBILE ONLY ================= -->
+    <div class="ix-mob">
+      <section class="ix-card" aria-labelledby="m-mission">
+        <h3 id="m-mission" class="ix-h">Our mission!</h3>
+        <ol>
+          <li><span class="ix-num">1</span><span>Help users with their English learning journey.</span></li>
+          <li><span class="ix-num">2</span><span>Let users translate websites to any level they are comfortable with!</span></li>
+        </ol>
+        <span class="ix-ast" aria-hidden="true">*</span>
+      </section>
+
+      <section class="ix-stat">
+        <strong>60%</strong>
+        <p>Of users report that they went up a language level in 2 months!</p>
+      </section>
+
+      <section class="ix-levels" aria-labelledby="m-levels">
+        <span class="ix-ast" aria-hidden="true">*</span>
+        <div>
+          <h3 id="m-levels" class="ix-h">Levels</h3>
+          <ul>
+            <li>A1 - Beginner</li>
+            <li>A2 - Pre-intermediate</li>
+            <li>B1 - Intermediate</li>
+            <li>B2 - Upper Intermediate</li>
+            <li>C1 - Advanced</li>
+            <li>C2 - Proficiency</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ix-how" aria-labelledby="m-how">
+        <h3 id="m-how" class="ix-h">How it works</h3>
+        <p>A little help. A lot more understanding.</p>
+        <ol>
+          <li><span class="ix-num">1</span><div><b>Choose your level</b><span>Pick the English level that feels right for you.</span></div></li>
+          <li><span class="ix-num">2</span><div><b>Find something to read</b><span>Open a website on a topic you enjoy.</span></div></li>
+          <li><span class="ix-num">3</span><div><b>Make it make sense</b><span>Translate the page, a sentence or just one word.</span></div></li>
+        </ol>
+      </section>
+
+      <section class="ix-card" aria-labelledby="m-what">
+        <h3 id="m-what" class="ix-h">What we do!</h3>
+        <ol>
+          <li><span class="ix-num">1</span><span>Applies to all websites and depending on your language level, will translate the page!</span></li>
+          <li><span class="ix-num">2</span><span>Single word or sentence translation is also available for users!</span></li>
+        </ol>
+      </section>
+
+      <section class="ix-diff" aria-labelledby="m-diff">
+        <h3 id="m-diff" class="ix-h">See the difference</h3>
+        <p>The same idea, in clearer English.</p>
+        <div class="ix-quote ix-orig"><small>Original</small>“Regular physical activity can contribute to improved mental wellbeing.”</div>
+        <div class="ix-quote ix-simple"><small>Simpler English</small>“Moving your body often can help you feel better.”</div>
+      </section>
+
+      <section class="ix-small">
+        <h3>Small steps, every day.</h3>
+        <p1>Try one short article today. Choose a topic you love and read at your own pace.</p1>
+      </section>
+
+      <section class="ix-banner">
+        <a href="create-account.html">Click here to start your journey of improvement!</a>
+        <strong>Ready to Join?</strong>
+      </section>
+    </div>
+
+    <!-- ================= DESKTOP ONLY ================= -->
+
+    <!-- WHAT WE AIM TO DO -->
+    <section id="about" class="ix-desk section">
+      <div class="container-page">
+        <h2 class="text-center text-h3 font-bold text-forest-ink">What we aim to do</h2>
+
+        <div class="mt-10 grid items-center gap-6 md:grid-cols-3">
+          <div class="card-forest">
+            <h3 class="text-h4 font-semibold">Our mission!</h3>
+            <ol class="mt-6 space-y-4 text-p2">
+              <li class="flex gap-3">
+                <span class="num-circle">1</span>
+                <span class="text-p2">Help users with their English learning journey.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="num-circle">2</span>
+                <span class="text-p2">Let users translate websites to any level they are comfortable with!</span>
+              </li>
+            </ol>
+          </div>
+
+          <img src="assets/images/statistics-for-language-1.png"
+            alt="Stats about translators and interpreters"
+            class="mx-auto w-full rounded-xl bg-white dark:brightness-75" />
+
+          <div class="card-forest">
+            <h3 class="text-h4 font-semibold">What we do!</h3>
+            <ol class="mt-6 space-y-4 text-p2">
+              <li class="flex gap-3">
+                <span class="num-circle">1</span>
+                <span class="text-p2">Applies to all websites and, depending on your language level, will translate the page!</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="num-circle">2</span>
+                <span class="text-p2">Single word or sentence translation is also available for users!</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section id="how" class="ix-desk section">
+      <div class="container-page grid items-center gap-10 md:grid-cols-2">
+        <div>
+          <h2 class="text-h3 font-bold text-forest-ink">How we work!</h2>
+          <p class="mt-3 text-p1 font-semibold text-violet">"Simple and easy to use..."</p>
+          <p class="mt-16 max-w-[66ch] text-p1 leading-relaxed">
+            Our add-on allows users of all language levels to fluently be able
+            to use and understand all websites and even improve their language skills.
+          </p>
+        </div>
+
+        <div class="flex justify-center p-10">
+          <img src="assets/images/Humation 1 (4) 1.png"
+               alt="Illustration of a person with glasses"
+               class="h-auto w-full max-w-sm" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ONE WORD, A WHOLE NEW WORLD -->
+    <section class="ix-desk bg-forest py-16 text-cream">
+      <div class="container-page grid items-center gap-10 md:grid-cols-2">
+        <div>
+          <p class="text-p2 font-medium uppercase tracking-[0.03em] text-mint-text">
+            A little help. A lot more reading.
+          </p>
+          <h2 class="mt-4 text-h3 font-bold">One word.<br />A whole new world.</h2>
+          <p class="mt-8 max-w-[44ch] text-p2 leading-relaxed text-mint-text">
+            Translate a page, highlight a sentence, or get help with just one
+            word. You choose how much support you need.
+          </p>
+          <a href="#" class="btn-cream mt-8">Read at your level</a>
+          <p class="mt-6 text-p2 text-mint-text">More understanding. Fewer interruptions.</p>
+        </div>
+
+        <div class="rounded-2xl bg-cream p-6 text-ink">
+          <p class="text-p2 font-semibold uppercase tracking-[0.03em]">
+            Helpread / Reading example
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="pill">Full page</span>
+            <span class="pill">Selected text</span>
+            <span class="pill">One word</span>
+          </div>
+
+          <p class="mt-6 text-p2 font-semibold">Original text</p>
+          <p class="mt-2 rounded-md bg-highlight px-3 py-2 text-p2">
+            “The path was remarkably tranquil.”
+          </p>
+
+          <p class="mt-4 text-p2">AT A2 · “The path was very quiet.”</p>
+
+          <hr class="my-4 border-ink/30" />
+
+          <div class="flex flex-wrap items-baseline gap-x-6 gap-y-1">
+            <span class="text-p1 font-bold">tranquil</span>
+            <span class="text-p2">adjective · calm and quiet</span>
+          </div>
+          <p class="mt-4 text-p2 text-ink/70">Same idea. Words that meet you where you are.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUR LEVEL. YOUR PACE. -->
+    <section id="levels" class="ix-desk section">
+      <div class="container-page">
+        <h2 class="text-h3 font-bold text-forest-ink">Your level. Your pace.</h2>
+        <p class="mt-3 text-p2">
+          Start where reading feels comfortable. Try a new level when you feel ready.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+          <div class="level-tile-light">
+            <p class="text-h4 font-bold">A1</p>
+            <p class="mt-2 text-p2 font-semibold">First steps</p>
+            <p class="mt-3 text-p2 opacity-70">Familiar words. Short, simple sentences.</p>
+          </div>
+          <div class="level-tile-dark">
+            <p class="text-h4 font-bold">A2</p>
+            <p class="mt-2 text-p2 font-semibold">Everyday reads</p>
+            <p class="mt-3 text-p2 opacity-70">Everyday topics. Clear, direct language.</p>
+          </div>
+          <div class="level-tile-light">
+            <p class="text-h4 font-bold">B1</p>
+            <p class="mt-2 text-p2 font-semibold">More confidence</p>
+            <p class="mt-3 text-p2 opacity-70">Connected ideas. More detail and useful vocabulary.</p>
+          </div>
+          <div class="level-tile-dark">
+            <p class="text-h4 font-bold">B2</p>
+            <p class="mt-2 text-p2 font-semibold">Go deeper</p>
+            <p class="mt-3 text-p2 opacity-70">Longer reads. More complex ideas and phrases.</p>
+          </div>
+          <div class="level-tile-light">
+            <p class="text-h4 font-bold">C1</p>
+            <p class="mt-2 text-p2 font-semibold">Explore detail</p>
+            <p class="mt-3 text-p2 opacity-70">Rich vocabulary. Subtle meanings and longer texts.</p>
+          </div>
+          <div class="level-tile-dark">
+            <p class="text-h4 font-bold">C2</p>
+            <p class="mt-2 text-p2 font-semibold">Read with nuance</p>
+            <p class="mt-3 text-p2 opacity-70">Complex writing. Fine distinctions and fluent reading.</p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-p2">
+          A1-C2 are English proficiency levels, not a test score. Choose the support that suits you.
+        </p>
+      </div>
+    </section>
+
+    <!-- A FEW CLICKS -->
+    <section class="ix-desk bg-forest py-14 text-cream">
+      <div class="container-page">
+        <h2 class="text-h3 font-bold">A few clicks. A new way to read.</h2>
+
+        <ol class="mt-8 grid gap-8 md:grid-cols-3">
+          <li>
+            <p class="text-p1 font-bold text-sun">01</p>
+            <h3 class="mt-2 text-p1 font-semibold">Add Helpread</h3>
+            <p class="mt-2 text-p2 text-mint-text">Keep reading support close by with the browser add-on.</p>
+          </li>
+          <li>
+            <p class="text-p1 font-bold text-sun">02</p>
+            <h3 class="mt-2 text-p1 font-semibold">Choose your level</h3>
+            <p class="mt-2 text-p2 text-mint-text">Pick an English level from A1 to C2 to shape your reading experience.</p>
+          </li>
+          <li>
+            <p class="text-p1 font-bold text-sun">03</p>
+            <h3 class="mt-2 text-p1 font-semibold">Make reading a habit</h3>
+            <p class="mt-2 text-p2 text-mint-text">Translate the page or highlight only the part you need help with.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- READ A LITTLE -->
+    <section class="ix-desk section">
+      <div class="container-page grid items-start gap-10 md:grid-cols-2">
+        <div>
+          <p class="text-p2 font-medium uppercase tracking-[0.03em]">Small reads. Steady practice.</p>
+          <h2 class="mt-4 text-h3 font-bold text-forest-ink">Read a little.<br />Learn along the way.</h2>
+          <p class="mt-8 max-w-[44ch] text-p1 leading-relaxed">
+            Choose something you enjoy. Read first, ask for help when you need
+            it, then try again.
+          </p>
+          <p class="mt-6 text-p1">No rush. No need to understand every word.</p>
+        </div>
+
+        <div class="card-peach p-8">
+          <h3 class="text-p1 font-bold text-forest-ink">Your next 5-minute read</h3>
+          <ol class="mt-5 space-y-4 text-p2">
+            <li class="flex gap-4"><span class="font-bold">01</span><span class="text-p1">Pick an article about something you love.</span></li>
+            <li class="flex gap-4"><span class="font-bold">02</span><span class="text-p1">Try a sentence before translating it.</span></li>
+            <li class="flex gap-4"><span class="font-bold">03</span><span class="text-p1">Read the tricky part again on your own.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUR INTERESTS -->
+    <section class="ix-desk pb-16">
+      <div class="container-page">
+        <h2 class="text-h4 font-bold text-forest-ink">Your interests are the starting point.</h2>
+
+        <div class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="card-forest p-6">
+            <h3 class="text-p1 font-semibold">Stay curious</h3>
+            <p class="mt-2 text-p1 text-mint-text">News, culture and new ideas. Keep following the story.</p>
+          </div>
+          <div class="card-sand p-6">
+            <h3 class="text-p1 font-semibold text-forest">Read for real life</h3>
+            <p class="mt-2 text-p1">Recipes and everyday guides. Understand the useful details.</p>
+          </div>
+          <div class="card-forest p-6">
+            <h3 class="text-p1 font-semibold">Follow what you love</h3>
+            <p class="mt-2 text-p1 text-mint-text">Hobbies, travel and more. Read about your favourite things.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="ix-desk section">
+      <div class="container-page">
+        <h2 class="text-h3 font-bold text-forest-ink">A few good questions.</h2>
+
+        <div class="mt-8 grid gap-x-10 gap-y-8 md:grid-cols-2">
+          <div class="border-t border-violet/50 pt-4">
+            <h3 class="text-p1 font-semibold text-violet">Does it only translate whole pages?</h3>
+            <p class="mt-2 text-p1">No. You can translate a full page, a highlighted passage, or one unfamiliar word.</p>
+          </div>
+          <div class="border-t border-violet/50 pt-4">
+            <h3 class="text-p1 font-semibold text-violet">Which reading levels can I choose?</h3>
+            <p class="mt-2 text-p1">Choose from A1, A2, B1, B2, C1 and C2. The wording adapts to the level you select.</p>
+          </div>
+          <div class="border-t border-violet/50 pt-4">
+            <h3 class="text-p1 font-semibold text-violet">What if I don't know my level?</h3>
+            <p class="mt-2 text-p1">Start with a level that feels comfortable. Try another if the text feels too easy or too hard.</p>
+          </div>
+          <div class="border-t border-violet/50 pt-4">
+            <h3 class="text-p1 font-semibold text-violet">How can this support my reading?</h3>
+            <p class="mt-2 text-p1">Use translations to understand a tricky part, then return to the text and give it another try.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="ix-desk bg-forest py-14 text-cream">
+      <div class="container-page flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+        <div>
+          <h2 class="text-h3 font-bold">Make the web<br />your next good read.</h2>
+          <p class="mt-4 text-p2 text-mint-text">A little support, at a level that feels like you.</p>
+        </div>
+        <a href="download.html" class="btn-sun">Get Helpread</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="pb-8 pt-12">
+    <div class="container-page">
+      <div class="grid items-center gap-10 md:grid-cols-[auto_1fr_1fr_1fr]">
+        <img src="assets/images/Humation-3.png" alt="" class="h-40 w-auto" />
+
+        <div>
+          <h3 class="text-p1 font-semibold text-forest-ink">Contact us</h3>
+          <p class="mt-2 text-p2">085 101 8459</p>
+          <a href="mailto:Helpread@workemail.com" class="text-p2">Helpread@workemail.com</a>
+        </div>
+
+        <div id="download">
+          <a href="download.html" class="text-p1 font-semibold text-forest-ink underline">Download</a>
+        </div>
+
+        <div>
+          <h3 class="text-p1 font-semibold text-forest-ink">Socials</h3>
+          <div class="mt-3 flex gap-4 text-p2 font-semibold text-violet">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">X</a>
+            <a href="#">Pinterest</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="policy" class="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-p2 opacity-60">
+        <a href="#">Condition agreement</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Privacy policy</a>
+        <span>Trademark for Helpread©</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/theme.js" defer></script>
+
+</body>
+</html>
