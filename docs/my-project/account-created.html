@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Helpread | Account created</title>
 
+  <script>
+  try {
+    var saved = localStorage.getItem("theme");
+    document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+  } catch (e) {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
+
   <link rel="stylesheet" href="assets/app.css" />
   <link rel="stylesheet" href="app.css" />
 </head>
@@ -27,8 +36,8 @@
     <div class="flex items-center gap-3 text-p2">
       <!-- Desktop -->
       <button type="button" class="cr-desk-only">Language</button>
-      <button type="button" class="btn-forest cr-desk-only">Menu</button>
 
+      <button type="button" class="btn-forest" data-theme-toggle aria-pressed="false">Dark mode</button>
       <!-- Mobile -->
       <button type="button" class="cr-icon-btn cr-mobile-only" aria-label="Language">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#14281E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
