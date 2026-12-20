@@ -775,3 +775,8 @@ body { overflow-x: hidden; }
 [data-theme="dark"] .container-page.border-t {
   border-color: var(--color-line);
 }
+
+[data-theme="dark"] .border-forest\/20,
+[data-theme="dark"] .border-ink\/10 {
+  border-color: var(--color-line);
+}
